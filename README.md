@@ -1,5 +1,7 @@
 # @agentage/find-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agentage-find-mcp-8954eec5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agentage-find-mcp-8954eec5)
+
 ![Your AI finds the right tool in seconds - from 17,000+](https://github.com/agentage/find-mcp/raw/master/docs/banner.svg)
 
 Give your AI a directory of 17,000+ tools. One command connects Claude, Cursor, or VS Code to
